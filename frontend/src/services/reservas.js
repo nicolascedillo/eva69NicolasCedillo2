@@ -12,7 +12,7 @@ export async function listarReservas(){
 }
 
 export async function crearReserva(reserva){
-    const response = await fetch(`${API_URL}/tareas`, {
+    const response = await fetch(API_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(reserva)

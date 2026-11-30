@@ -16,6 +16,8 @@ function ReservasTabla(){
             }
 
         }
+
+        obtReservas();
     },[]);
 
     return(
@@ -40,6 +42,7 @@ function ReservasTabla(){
                     <td>{i.codigo}</td>
                     <td>{i.huesped}</td>
                     <td>{i.alojamiento}</td>
+                    <td>{i.noches}</td>
                     <td>{i.tarifa_noche}</td>
                     <td>{i.total}</td>
                     <td>{i.codigo_confirmacion}</td>
