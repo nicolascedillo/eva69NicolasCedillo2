@@ -6,7 +6,11 @@ function listar(req,res){
 
 function creacion(req,res){
     const datos = req.body ?? {};
-    res.json(crear(datos))
+    try {
+        res.status(201).json(crear(datos));
+    } catch (error) {
+        res.status(error.status ?? 400).json({ error: error.message });
+    }
 }
 
 export {listar,creacion};
